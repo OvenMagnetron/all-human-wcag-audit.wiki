@@ -1,4 +1,5 @@
 # Accessibility test van de website [Vomar.nl](https://www.vomar.nl/)
+![image](https://github.com/OvenMagnetron/all-human-wcag-audit/assets/91184609/a50ef693-1782-4c66-b18e-8fa956f1f849)
 
 ## Lighthouse Audit
 ![image](https://github.com/OvenMagnetron/all-human-wcag-audit/assets/91184609/eadf811f-f382-4885-9b79-ed503c82de33)
