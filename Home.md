@@ -58,3 +58,4 @@ Uitleg: De site heeft een title element, dit is de naam van de pagina.
 > Dit wordt niet gebruikt.
 
 ## Conclusie
+Er zijn nog genoeg problemen dat er opgelost kan worden op de website. Probeer de site wat toegankelijker te maken.
