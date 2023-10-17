@@ -27,3 +27,34 @@ Uitleg: Elementen hebben een eigen id, dat is netter.
 Uitleg: De site heeft een title element, dit is de naam van de pagina.
 
 ## Handmatige accessibility Review
+### Start with the keyboard.
+* Outline: none bij het tabben door de site.  
+> Als ik door de site tab dan is er geen outline zichtbaar. Hierdoor kunnen mensen niet goed navigeren met een visuele beperking.  
+* Overeen komen van het tabben met de volgorde in de bijv. dropdowns.  
+> Als de outline zichtbaar is bekijk dan of dit overeenkomt met de dropdowns. Is er een juiste volgorde of niet.  
+* Verwijder ontzichtbare elementen.  
+> N.V.T.  
+
+### Try it with a screen reader.
+* Alt text bij de images.  
+>  Er zijn bij enkele images geen alt text. Voeg deze toe!
+* Custom controls bij de aria-labels.
+> De menu's hebben geen aria-labels eraan toegevoegd.
+* De volgorde van de screen reader.
+> De volgorde van de site was goed.
+
+### Interactive elements like links and buttons should indicate their purpose and state
+* Bij links, buttons en andere ineractive moeten duidelijk zijn.
+> Doormiddel van kleur is er duidelijk gemaakt wat links zijn. Knoppen kunnen wel wat duidelijker.
+* Over een link of button hoveren moet duidelijk zijn.
+> Er gebeurd helaas niks als je op een link of button hovered. Dit kan heel makkelijk worden toegevoegd door een andere kleur aan de link of button te geven.
+
+### Take advantage of headings and landmarks
+* H1-h6 hirachie.
+> Er wordt goed gebruik gemaakt van de headings. Ze bouwen het netjes af (beginnen met h1, dan h2 etc.).
+* Gebruik landmarks en roles.
+> Er wordt helaas geen gebruik gemaakt van roles. Voeg bijvoorbeeld aan de zoek bar een role toe met "search" of iets dergelijks.
+* Vermijd de role "application".
+> Dit wordt niet gebruikt.
+
+## Conclusie
