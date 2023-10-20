@@ -63,5 +63,5 @@ Er zijn nog genoeg problemen die opgelost kunnen worden op de website. Probeer d
 
 ## Feedback
 ### Feedback van Tom:
-Je zou nog bij de oplossingen stukjes code kunnen toevoegen.
+Je zou nog bij de oplossingen stukjes code kunnen toevoegen.  
 Eventueel nog wat plaatjes toevoegen om het duidelijker te maken.
