@@ -60,3 +60,8 @@ Uitleg: De site heeft een title element, dit is de naam van de pagina.
 
 ## Conclusie
 Er zijn nog genoeg problemen die opgelost kunnen worden op de website. Probeer de site wat toegankelijker te maken.
+
+## Feedback
+### Feedback van Tom:
+Je zou nog bij de oplossingen stukjes code kunnen toevoegen.
+Eventueel nog wat plaatjes toevoegen om het duidelijker te maken.
